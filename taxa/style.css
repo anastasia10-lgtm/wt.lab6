@@ -1,0 +1,178 @@
+/* Загальні стилі */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fdfbf7; /* М'який світлий відтінок */
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Верхній колонтитул (Header) */
+.header {
+    background: linear-gradient(135deg, #4a2e16, #6a421e);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 2rem;
+    letter-spacing: 0.5px;
+}
+
+/* Верхнє меню навігації */
+.nav {
+    background-color: #8c5a2b;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    list-style-type: none; /* Прибирає маркери списку, якщо використовується <ul> */
+    margin: 0;
+    padding: 0;
+}
+
+.nav a,
+.nav li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+/* Реакція на наведення миші (Hover) */
+.nav a:hover,
+.nav li a:hover {
+    background-color: #5c3919;
+    transform: translateY(-2px);
+}
+
+/* Реакція на натискання (Active) — зміна кольору фону */
+.nav a:active,
+.nav li a:active {
+    background-color: #3d2410;
+}
+
+/* Основний контейнер */
+.container {
+    display: flex;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 15px;
+    gap: 30px;
+}
+
+/* Бокова колонка (Sidebar) */
+.sidebar {
+    flex: 1;
+    background-color: #f4eae1;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    height: fit-content;
+    border-left: 4px solid #8c5a2b;
+}
+
+.sidebar h3 {
+    margin-top: 0;
+    color: #4a2e16;
+}
+
+/* Основна область контенту (Main content) */
+.content {
+    flex: 3;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.content h2 {
+    color: #4a2e16;
+    border-bottom: 2px solid #f4eae1;
+    padding-bottom: 8px;
+    margin-top: 30px;
+}
+
+.content h2:first-of-type {
+    margin-top: 0;
+}
+
+/* Зображення */
+.content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    display: block;
+}
+
+/* Таблиці */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background-color: #8c5a2b;
+    color: white;
+}
+
+tr:hover {
+    background-color: #fcf9f5;
+}
+
+/* Списки */
+ul, ol {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Нижній колонтитул (Footer) */
+.footer {
+    background-color: #4a2e16;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+
+/* Адаптивність для мобільних пристроїв */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        margin: 15px;
+        gap: 15px;
+    }
+    
+    .nav {
+        flex-direction: column;
+    }
+    
+    .nav a,
+    .nav li a {
+        width: 100%;
+    }
+}
